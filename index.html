@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediaShare - Upload & Share</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📸 MediaShare</h1>
+            <p>Upload, Share, Download - Mudah & Cepat</p>
+        </header>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📁</div>
+                <p>Klik atau drag & drop foto/video</p>
+                <input type="file" id="fileInput" multiple accept="image/*,video/*" style="display: none;">
+            </div>
+            <button id="uploadBtn" class="upload-btn" disabled>Upload Files</button>
+        </section>
+
+        <!-- Files List -->
+        <section class="files-section">
+            <div class="files-header">
+                <h2>My Files (<span id="fileCount">0</span>)</h2>
+                <input type="text" id="searchInput" placeholder="🔍 Cari file...">
+            </div>
+            <div class="files-grid" id="filesGrid">
+                <!-- Files akan muncul di sini -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
